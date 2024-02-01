@@ -1,4 +1,5 @@
 Welcome to the IKEA-meatballs wiki!
+This is a working-hour log for each contributor in our group.
 
 > 01/28/2024
 
