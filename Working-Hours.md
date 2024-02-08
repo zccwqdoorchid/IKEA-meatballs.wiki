@@ -17,6 +17,9 @@ Xinyuan Mo （~5 hr）
 - studying week#3 tutorial
 - writing code for relevance ranking & combining with week#2's code (boolean search); pushed code to GitHub
 
+Zongchan Chen (~1.5 hrs)
+- studying week3 materials
+
 > 02/06/2024
 
 Xinyuan Mo （~40 min）
