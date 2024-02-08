@@ -1,15 +1,45 @@
 Welcome to the IKEA-meatballs wiki!
 This is a working-hour log for each contributor in our group.
 
-> 01/28/2024
+> 02/07/2024
 
-Xinyuan Mo (~1hr 30 min)
-- writing the code that asks the user for query (the while loop)
+Xinyuan Mo （~5 hr）
+- studying week#3 tutorial
+- writing code for relevance ranking & combining with week#2's code (boolean search); pushed code to GitHub
 
-> 01/28/2024
+> 02/06/2024
 
-Xinyuan MO (~20 min)
-- fixing several problems with the previous code (on 01/28)
+Xinyuan Mo （~40 min）
+- studying week#3 tutorial
+
+
+> 02/05/2024
+
+Xinyuan Mo （~4hr）
+- updating week#2's code: handling query with >1 word, query with white spaces; - - fixing the result-printing function; handiling huge document size
+
+
+> 02/04/2024
+
+Xinyuan Mo （~1h 20 min）
+- continue studying the boolean search notebook, online python tutorials & fixing - code for week#2
+
+
+> 02/02/2024
+
+Xinyuan Mo （~2hr）
+- studying the boolean search notebook
+- fixing code for week#2
+
+
+> 01/31/2024
+
+Zongchan Chen (~3 hrs 30 min)
+-working on the invalid term search function
+
+Xinyuan Mo (~30 min)
+- pushing code (01/28) to Github & adjust it to fit Zongchan's code
+
 
 > 01/30/2024
 
@@ -20,11 +50,17 @@ Xinyuan Mo (~4 hrs 20 min)
 Zongchan Chen (~1 hour)
 - studying the boolean loop
 
-> 01/31/2024
 
-Zongchan Chen (~3 hrs 30 min)
--working on the invalid term search function
+> 01/29/2024
 
-Xinyuan Mo (~30 min)
-- pushing code (01/28) to Github & adjust it to fit Zongchan's code
+Xinyuan MO (~20 min)
+- fixing several problems with the previous code (on 01/28)
+
+
+> 01/28/2024
+
+Xinyuan Mo (~1hr 30 min)
+- writing the code that asks the user for query (the while loop)
+
+
 
