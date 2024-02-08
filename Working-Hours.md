@@ -1,6 +1,16 @@
 Welcome to the IKEA-meatballs wiki!
 This is a working-hour log for each contributor in our group.
 
+> 02/09/2024
+
+Zongchan Chen (~1.5 hrs)
+- working on week3 wildcard search, pushed to Github
+
+> 02/08/2024
+
+Zongchan Chen (~6 hrs)
+- studying week3 materials, working on week2 boolean search "and" "or" operants (failed), working on week3 ranked search (at first for stemming, failed, then wildcard)
+
 > 02/07/2024
 
 Xinyuan Mo （~5 hr）
@@ -24,6 +34,8 @@ Xinyuan Mo （~4hr）
 Xinyuan Mo （~1h 20 min）
 - continue studying the boolean search notebook, online python tutorials & fixing - code for week#2
 
+Zongchan Chen (~1h)
+- fixing code for week2 and trouble shooting my laptop environment
 
 > 02/02/2024
 
