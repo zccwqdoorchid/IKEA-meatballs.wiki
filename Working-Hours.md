@@ -1,6 +1,34 @@
 Welcome to the IKEA-meatballs wiki!
 This is a working-hour log for each contributor in our group.
 
+
+> 02/15/2024
+
+Xinyuan Mo （~5.5hr）
+- studying online flask and jinja tutorial videos
+- continue writing py & html file, trying to solve the browser displaying error (unsuccessful)
+
+> 02/14/2024
+
+Xinyuan Mo （~30 min）
+- studying online flask and jinja tutorial videos
+
+
+> 02/13/2024
+
+Xinyuan Mo （~2.5hr）
+- studying flask and jinja tutorials
+- writing html forsearch engine UI webpage
+- writing code to py file to fit week3's code for this week's task
+
+
+> 02/09/2024
+
+Xinyuan Mo （~2hr）
+- deciding final project topic
+- studying flask and jinja tutorials
+
+
 > 02/09/2024
 
 Zongchan Chen (~1.5 hrs)
