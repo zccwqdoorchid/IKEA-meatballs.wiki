@@ -78,7 +78,7 @@ Xinyuan Mo （~2hr）
 > 01/31/2024
 
 Zongchan Chen (~3 hrs 30 min)
--working on the invalid term search function
+- working on the invalid term search function
 
 Xinyuan Mo (~30 min)
 - pushing code (01/28) to Github & adjust it to fit Zongchan's code
