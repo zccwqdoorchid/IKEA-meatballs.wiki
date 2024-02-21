@@ -4,13 +4,13 @@ This is a working-hour log for each contributor in our group.
 > 02/21/2024
 
 Xinyuan Mo （~3.5 hrs）
-- web scraping code continued：managed to scrape all relevant info from seperate pages(through hrefs)!
+- web scraping code continued: managed to scrape all relevant info from separate pages (through hrefs)!
 
 > 02/20/2024
 
 Xinyuan Mo （~4 hrs）
 - studying online tutorials about web scraping
-- web scraping code continued：tryed to scrape through hrefs on ONE webpage (success! next step: scrape from multiple webpages)
+- web scraping code continued：tried to scrape through hrefs on ONE webpage (success! next step: scrape from multiple webpages)
 
 > 02/19/2024
 
@@ -21,7 +21,7 @@ Xinyuan Mo （~1 hrs）
 > 02/18/2024
 
 Xinyuan Mo （~50 min）
-- working on with web scraping for galleries (our projrct topic)
+- working on with web scraping for galleries (our project topic)
 
 > 02/16/2024
 
@@ -53,7 +53,7 @@ Zongchan Chen (0.5 hr)
 
 Xinyuan Mo （~2.5hr）
 - studying flask and jinja tutorials
-- writing html forsearch engine UI webpage
+- writing html for search engine UI webpage
 - writing code to py file to fit week3's code for this week's task
 
 
