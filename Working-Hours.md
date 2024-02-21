@@ -1,16 +1,40 @@
 Welcome to the IKEA-meatballs wiki!
 This is a working-hour log for each contributor in our group.
 
+> 02/21/2024
+
+Xinyuan Mo （~3.5 hrs）
+- web scraping code continued：managed to scrape all relevant info from seperate pages(through hrefs)!
+
+> 02/20/2024
+
+Xinyuan Mo （~4 hrs）
+- studying online tutorials about web scraping
+- web scraping code continued：tryed to scrape through hrefs on ONE webpage (success! next step: scrape from multiple webpages)
+
+> 02/19/2024
+
+Xinyuan Mo （~1 hrs）
+- web scraping continued
+- trying to fix problem with mixed-up info under the same tag
+
+> 02/18/2024
+
+Xinyuan Mo （~50 min）
+- working on with web scraping for galleries (our projrct topic)
 
 > 02/16/2024
 
 Zongchan Chen (~1 hr)
 - adding website design and customized image (failed on puhti, worked only on local)
 
+Xinyuan Mo （~2hrs）
+- fixing webpage error (finally successful!)
+- discussing with the group about final project aim & job division 
 
 > 02/15/2024
 
-Xinyuan Mo （~5.5hr）
+Xinyuan Mo （~5.5hrs）
 - studying online flask and jinja tutorial videos
 - continue writing py & html file, trying to solve the browser displaying error (unsuccessful)
 
