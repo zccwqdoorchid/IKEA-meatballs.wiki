@@ -14,7 +14,7 @@ Xinyuan Mo （~4 hrs）
 
 > 02/19/2024
 
-Xinyuan Mo （~1 hrs）
+Xinyuan Mo （~1 hr）
 - web scraping continued
 - trying to fix problem with mixed-up info under the same tag
 
