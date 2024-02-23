@@ -1,6 +1,17 @@
 Welcome to the IKEA-meatballs wiki!
 This is a working-hour log for each contributor in our group.
 
+> 02/23/2024
+
+Zongchan Chen (~1 hr)
+
+- trying to fix the boolean search (failed) and add web designs (not much progress)
+
+> 02/22/2024
+
+Zongchan Chen (~5.5 hrs)
+- merging search features (still having issues with boolean search) and implementing flask while dealing with technical difficulties
+
 > 02/21/2024
 
 Xinyuan Mo （~3.5 hrs）
