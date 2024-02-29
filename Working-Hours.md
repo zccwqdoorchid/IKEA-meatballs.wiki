@@ -1,11 +1,42 @@
 Welcome to the IKEA-meatballs wiki!
 This is a working-hour log for each contributor in our group.
+> 02/29/2024
+
+Xinyuan Mo （~11 hr）
+- modifying wildcard search continued: enable its combination with both boolean & relavance search
+- adjusting searching funcs based on the change above
+- updating data visualization code
+- updating html for search page (+ css)
+- adding plot for search results (location distribution of all related exhibitions)
+
+> 02/28/2024
+
+Xinyuan Mo （~4 hr）
+- modifying wildcard search func: change its output into a list of all pissble queries based on the "*" word
+- adding a favicon to the webpage (yeah!)
+
+> 02/27/2024
+
+Xinyuan Mo （~6.5 hr）
+- modifying py code (the search funcs)
+- finished html for the home page (with an href to the searach page)
+
+> 02/24/2024
+
+Xinyuan Mo （~2 hr）
+- finalizing data visualization code
+
 
 > 02/23/2024
 
 Zongchan Chen (~1 hr)
-
 - trying to fix the boolean search (failed) and add web designs (not much progress)
+
+Xinyuan Mo （~4 hr）
+- fixing web scraping code:
+1) gallery location 
+2) adding one more new output (list of brief intro paragraph for each exhibition)
+- code for data visualization
 
 > 02/22/2024
 
