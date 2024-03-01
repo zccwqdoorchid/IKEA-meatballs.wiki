@@ -1,5 +1,12 @@
 Welcome to the IKEA-meatballs wiki!
 This is a working-hour log for each contributor in our group.
+
+> 03/01/2024
+
+Xinyuan Mo （~1 hr）
+- updating search page UI
+
+
 > 02/29/2024
 
 Xinyuan Mo （~11 hr）
