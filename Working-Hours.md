@@ -3,8 +3,10 @@ This is a working-hour log for each contributor in our group.
 
 > 03/01/2024
 
-Xinyuan Mo （~1 hr）
+Xinyuan Mo （~2 hr）
 - updating search page UI
+- separate css from html
+- solving the problem that favicon does not display
 
 
 > 02/29/2024
