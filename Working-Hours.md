@@ -26,6 +26,8 @@ Xinyuan Mo （~6.5 hr）
 Xinyuan Mo （~2 hr）
 - finalizing data visualization code
 
+Zongchan Chen (~7 hrs)
+- working on fixing boolean search and reading web scraping data from txt (boolean search worked that day with multiple tests but two days later it didn't, eventually Xinyuan fixed it. Also, she managed to import scraped data directly instead of from not updated txt file).
 
 > 02/23/2024
 
