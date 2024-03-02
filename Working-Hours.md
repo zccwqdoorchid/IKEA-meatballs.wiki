@@ -1,6 +1,11 @@
 Welcome to the IKEA-meatballs wiki!
 This is a working-hour log for each contributor in our group.
 
+Xinyuan Mo （~1 hr）
+- fixing the the "logic words appearing at beginning/end of a query  -> webpage crashes"  problem.
+- ... and the "enter white space as query -> webpage crashes"  problem.
+
+
 > 03/01/2024
 
 Xinyuan Mo （~2 hr）
