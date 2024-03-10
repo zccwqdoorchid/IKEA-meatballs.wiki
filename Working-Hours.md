@@ -3,9 +3,10 @@ This is a working-hour log for each contributor in our group.
 
 > 03/10/2024
 
-Xinyuan Mo （~3 hr）
+Xinyuan Mo （~4 hr）
 - Debugging the newly added lemmatization functions
 - Fixing the description of search modes in html/README accordingly
+- Fixing the re-appearing "query is multiple whitespace -> crashes" issue
 
 > 03/09/2024
 
