@@ -1,10 +1,16 @@
 Welcome to the IKEA-meatballs wiki!
 This is a working-hour log for each contributor in our group.
 
+> 03/10/2024
+
+Xinyuan Mo （~3 hr）
+- Debugging the newly added lemmatization functions
+- Fixing the description of search modes in html/README accordingly
+
 > 03/09/2024
 
 Xinyuan Mo （~2 hr）
-- Finishing the edit of README file
+- Finishing the edition of README file
 
 > 03/08/2024
 
